@@ -1,0 +1,19 @@
+name: poppify
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - video
+    - ai-video
+    - social-media
+    - music
+    - remote
+about:
+  title: Poppify
+  description: Make and post short videos — AI Video (Veo, Kling, Seedance, Wan, MiniMax, the cheapest model per shot, priced in seeds before anything is made), Motion cards, Slides, music and voiceovers, scheduled to Instagram, YouTube and Facebook.
+  icon: https://www.google.com/s2/favicons?domain=poppify.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://poppify.ai/mcp
